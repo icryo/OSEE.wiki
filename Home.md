@@ -1,8 +1,10 @@
 Below are the items the OSEE course calls out as part of it's syllabus from the signup page. If this information is considered sensitive for any reason please reach out and I'll quickly adjust this. I'm working to gather material on these items before the course in 2021. Items below are not complete and only the items I feel I need more time with.
 
 2.2.4 Debugger automation: Pykd and findrop.py
-
+https://www.thezdi.com/blog/2018/7/19/mindshare-an-introduction-to-pykd
 2.3 Flash Player Heap Internals Key Points
+https://www.offensive-security.com/awe/AWEPAPERS/Exploit_Adobe_Flash_Under_the_Latest_Mitigation_Read.pdf
+https://www.rapid7.com/db/modules/exploit/multi/browser/adobe_flash_hacking_team_uaf
 
 2.5 Heap Overflow Case Study: CVE-2015-3104 Proof of Concept
 
