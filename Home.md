@@ -31,3 +31,41 @@ Below are the items the OSEE course calls out as part of it's syllabus from the 
 https://github.com/leeqwind/HolicPOC/tree/master/windows/win32k/CVE-2016-0165
 
 https://www.exploit-db.com/exploits/41721
+
+ - Module 0x01 DEP/ASLR Bypass and Sandbox Escape via Flash Heap Overflow
+	`Vulnerable Software and Version:` Adobe Flash Player 16.0.0.235 / 17.0.0.188
+	[Software Link](http://fouladi.persiangig.com/exe/Adobe.Flash.Player.16.0.0.235.Windows_Soft98.iR.zip)
+	Vulnerability Type: `Integer Overflow`
+
+	* Sandbox Escape
+		* [CVE-2015-3081 Flash Broker-Based - Sandbox Escape via Timing Attack Against File Moving](https://www.exploit-db.com/exploits/37842) 
+		* [CVE-2015-3082 Flash Broker-Based - Sandbox Escape via Forward Slash Instead of Backslash](https://www.exploit-db.com/exploits/37840)
+
+ - Module 0x02 CFG/ACG Bypass and Sandbox Escape via Microsoft Edge Type Confusion
+	* 64-bit Windows
+	* Main 64-bit Enhancements
+	* JavaScript on 64-bit
+	* Microsoft Edge and WinDbg
+	* Type Confusion Case Study: CVE-2017-8601 POC
+		* Vulnerable Software and Version: [Microsoft Edge in Windows 10 1703](http://windowsiso.net/windows-10-iso/windows-10-creators-update-1703-download-build-15063/free-windows-10-creators-update-1703-iso-download-successful/?windowsiso_id=20)
+		* Vulnerability Type: `Incorrect JIT Optimization`
+
+	* Control Flow Guard Theory https://docs.microsoft.com/en-us/windows/win32/secbp/control-flow-guard
+		* CFG Implementation
+		* CFG History and Limitations
+		* Exercises
+			*  [Bypassing Control Flow Guard in Windows 10](https://improsec.com/tech-blog/bypassing-control-flow-guard-in-windows-10)
+			* [Bypassing Control Flow Guard in Windows 10 II](https://improsec.com/tech-blog/bypassing-control-flow-guard-on-windows-10-part-ii)
+		*	CFG Bypass Techniques
+			*	https://www.blackhat.com/docs/us-15/materials/us-15-Zhang-Bypass-Control-Flow-Guard-Comprehensively-wp.pdf
+
+	* [Arbitary Code Guard Theory](https://windowsadmins.com/tag/arbitrary-code-guard/)
+		* ACG Bypass Case Study: CVE-2017-8637
+			* OS Software and Version: `Microsoft Edge in Microsoft Windows 10 1703` 
+			* Software Link: Same as the one above 
+			* Vulnerability Type: `ACG Bypass`
+	* [Sandbox Escape Case Study: CVE-2016-0165](http://repwn.com/archives/26/)
+		* Vulnerable Software and Version: `Windows 10 1511 / Windows 7 SP1`
+		* [OS Link (Windows 10 1511)](http://windowsiso.net/windows-10-iso/windows-10-th2-download-build-10586/free-windows-10-threshold-2-download-successful/?windowsiso_id=21)
+	[OS Link (Windows 7 SP1)](https://softlay.net/operating-system/windows-7-ultimate-iso-download.html) 
+		* Vulnerability Type: `LPE (Sandbox Escape case)`
