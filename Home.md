@@ -71,3 +71,11 @@ https://www.exploit-db.com/exploits/41721
 		* [OS Link (Windows 10 1511)](http://windowsiso.net/windows-10-iso/windows-10-th2-download-build-10586/free-windows-10-threshold-2-download-successful/?windowsiso_id=21)
 	[OS Link (Windows 7 SP1)](https://softlay.net/operating-system/windows-7-ultimate-iso-download.html) 
 		* Vulnerability Type: `LPE (Sandbox Escape case)`
+
+
+
+
+
+
+
+https://rootkits.xyz/blog/2017/08/kernel-stack-overflow/#comment-2146
